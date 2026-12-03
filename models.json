@@ -7,6 +7,8 @@
   "nvidia/nemotron-3-ultra-550b-a55b:free",
   "nvidia/nemotron-3.5-lightning:free",
   "nvidia/nemotron-3.5-super-vl:free",
-  "recursive/flint-v1.0:free",
-  "scaledown/toolcall:free"
+  "particle-ai/particle-1:free",
+  "recursive/flint-v1.1:free",
+  "scaledown/toolcall:free",
+  "~recursive/flint-latest:free"
 ]

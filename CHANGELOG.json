@@ -665,6 +665,18 @@
         "particle-ai/particle-1:free"
       ],
       "total_models": 10
+    },
+    {
+      "timestamp": "2026-12-03T09:04:18.069646Z",
+      "added": [
+        "particle-ai/particle-1:free",
+        "recursive/flint-v1.1:free",
+        "~recursive/flint-latest:free"
+      ],
+      "removed": [
+        "recursive/flint-v1.0:free"
+      ],
+      "total_models": 12
     }
   ]
 }
