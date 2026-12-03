@@ -1,6 +1,6 @@
 # 📋 OpenRouter Free Models List
 
-*Last updated: 2026-12-01 04:16:08 GMT+8*
+*Last updated: 2026-12-02 12:30:47 GMT+8*
 
 Total Free Models: **10**
 
@@ -20,9 +20,9 @@ Total Free Models: **10**
 - `nvidia/nemotron-3.5-lightning:free`
 - `nvidia/nemotron-3.5-super-vl:free`
 
-### 🏢 PARTICLE-AI
-- `particle-ai/particle-1:free`
-
 ### 🏢 RECURSIVE
 - `recursive/flint-v1.0:free`
+
+### 🏢 SCALEDOWN
+- `scaledown/toolcall:free`
 
