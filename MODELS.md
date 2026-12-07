@@ -1,11 +1,8 @@
 # 📋 OpenRouter Free Models List
 
-*Last updated: 2026-12-07 00:24:01 GMT+8*
+*Last updated: 2026-12-08 04:47:32 GMT+8*
 
-Total Free Models: **12**
-
-### 🏢 BAIDU
-- `baidu/ernie-5.5-flash-preview:free`
+Total Free Models: **11**
 
 ### 🏢 GOOGLE
 - `google/gemma-4-26b-a4b-it:free`
