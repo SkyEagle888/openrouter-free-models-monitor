@@ -677,6 +677,14 @@
         "recursive/flint-v1.0:free"
       ],
       "total_models": 12
+    },
+    {
+      "timestamp": "2026-12-07T20:47:32.480228Z",
+      "added": [],
+      "removed": [
+        "baidu/ernie-5.5-flash-preview:free"
+      ],
+      "total_models": 11
     }
   ]
 }
