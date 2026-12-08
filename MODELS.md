@@ -1,8 +1,8 @@
 # 📋 OpenRouter Free Models List
 
-*Last updated: 2026-12-08 04:47:32 GMT+8*
+*Last updated: 2026-12-09 03:32:45 GMT+8*
 
-Total Free Models: **11**
+Total Free Models: **12**
 
 ### 🏢 GOOGLE
 - `google/gemma-4-26b-a4b-it:free`
@@ -10,6 +10,9 @@ Total Free Models: **11**
 
 ### 🏢 LIQUID
 - `liquid/lfm-3-1.7b:free`
+
+### 🏢 META
+- `meta/muse-ember-1.1:free`
 
 ### 🏢 NVIDIA
 - `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free`

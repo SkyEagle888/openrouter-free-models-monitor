@@ -685,6 +685,14 @@
         "baidu/ernie-5.5-flash-preview:free"
       ],
       "total_models": 11
+    },
+    {
+      "timestamp": "2026-12-08T19:32:45.983465Z",
+      "added": [
+        "meta/muse-ember-1.1:free"
+      ],
+      "removed": [],
+      "total_models": 12
     }
   ]
 }
