@@ -1,8 +1,8 @@
 # 📋 OpenRouter Free Models List
 
-*Last updated: 2026-12-10 06:28:59 GMT+8*
+*Last updated: 2026-12-11 08:13:46 GMT+8*
 
-Total Free Models: **12**
+Total Free Models: **11**
 
 ### 🏢 GOOGLE
 - `google/gemma-4-26b-a4b-it:free`
@@ -19,9 +19,6 @@ Total Free Models: **12**
 - `nvidia/nemotron-3-ultra-550b-a55b:free`
 - `nvidia/nemotron-3.5-lightning:free`
 - `nvidia/nemotron-3.5-super-vl:free`
-
-### 🏢 PARTICLE-AI
-- `particle-ai/particle-1:free`
 
 ### 🏢 RECURSIVE
 - `recursive/flint-v1.1:free`

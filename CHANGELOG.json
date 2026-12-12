@@ -693,6 +693,14 @@
       ],
       "removed": [],
       "total_models": 12
+    },
+    {
+      "timestamp": "2026-12-11T00:13:46.795493Z",
+      "added": [],
+      "removed": [
+        "particle-ai/particle-1:free"
+      ],
+      "total_models": 11
     }
   ]
 }
