@@ -701,6 +701,15 @@
         "particle-ai/particle-1:free"
       ],
       "total_models": 11
+    },
+    {
+      "timestamp": "2026-12-15T03:40:33.189573Z",
+      "added": [
+        "z-ai/glm-5.3:free",
+        "~z-ai/glm-latest:free"
+      ],
+      "removed": [],
+      "total_models": 13
     }
   ]
 }
