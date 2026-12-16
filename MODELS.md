@@ -1,8 +1,8 @@
 # 📋 OpenRouter Free Models List
 
-*Last updated: 2026-12-15 11:40:33 GMT+8*
+*Last updated: 2026-12-16 10:57:28 GMT+8*
 
-Total Free Models: **13**
+Total Free Models: **14**
 
 ### 🏢 GOOGLE
 - `google/gemma-4-26b-a4b-it:free`
@@ -24,6 +24,7 @@ Total Free Models: **13**
 - `recursive/flint-v1.1:free`
 
 ### 🏢 SCALEDOWN
+- `scaledown/toolcall-fast:free`
 - `scaledown/toolcall:free`
 
 ### 🏢 Z-AI
