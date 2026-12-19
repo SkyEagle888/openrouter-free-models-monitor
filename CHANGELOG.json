@@ -726,6 +726,14 @@
         "meta/muse-ember-1.1:free"
       ],
       "total_models": 13
+    },
+    {
+      "timestamp": "2026-12-19T13:16:05.425087Z",
+      "added": [
+        "prime-intellect/intellect-4:free"
+      ],
+      "removed": [],
+      "total_models": 14
     }
   ]
 }
