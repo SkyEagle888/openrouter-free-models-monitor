@@ -742,6 +742,14 @@
       ],
       "removed": [],
       "total_models": 15
+    },
+    {
+      "timestamp": "2026-12-23T14:55:06.552045Z",
+      "added": [],
+      "removed": [
+        "scaledown/toolcall-fast:free"
+      ],
+      "total_models": 14
     }
   ]
 }
