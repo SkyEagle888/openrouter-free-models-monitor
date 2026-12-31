@@ -1,6 +1,6 @@
 # 📋 OpenRouter Free Models List
 
-*Last updated: 2026-12-30 23:13:56 GMT+8*
+*Last updated: 2026-12-31 23:18:47 GMT+8*
 
 Total Free Models: **14**
 
